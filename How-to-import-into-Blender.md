@@ -1,4 +1,4 @@
-<img width="1465" height="970" alt="image" src="https://github.com/user-attachments/assets/9542b50f-74bf-4e90-b265-3be872eddba3" />
+<img alt="image" src="https://github.com/user-attachments/assets/9542b50f-74bf-4e90-b265-3be872eddba3" />
 
 ## Importing Manticorp heightmaps into Blender at real-world scale
 
